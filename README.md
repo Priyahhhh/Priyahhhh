@@ -1,8 +1,8 @@
 # 💫 Hey there, I am Hema Priya.G!  
 
-🔭 Currently exploring **Cloud Computing**, **DevOps**, and **Full-Stack Web Development**  
+🔭 Currently exploring **Cloud Computing** and **Full-Stack Web Development**  
 🌱 Passionate about building **innovative, real-world projects** for societal impact  
-💬 Ask me about **Java**, **Web Development**, **DSA**, **Multi-Cloud Systems**, and **Football**  
+💬 Ask me about **Java**, **Web Development**, **DSA**.  
 
 ---
 
