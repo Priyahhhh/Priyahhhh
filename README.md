@@ -1,4 +1,4 @@
-# 💫 Hey there, I am Hema Priya.G!  
+# 💫 Hey there, I am Hemapriya.G!  
 
 🔭 Currently exploring **Cloud Computing** and **Full-Stack Web Development**  
 🌱 Passionate about building **innovative, real-world projects** for societal impact  
