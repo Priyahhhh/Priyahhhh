@@ -1,9 +1,5 @@
 # 💫 Hey there, I am Hemapriya.G!  
 
-🔭 Currently exploring **Cloud Computing** and **Full-Stack Web Development**  
-🌱 Passionate about building **innovative, real-world projects** for societal impact  
-💬 Ask me about **Java**, **Web Development**, **DSA**.  
-
 ---
 
 ## 🌐 Connect with me  
